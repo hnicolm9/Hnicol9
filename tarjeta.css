@@ -1,0 +1,28 @@
+* {
+    font-size: 1.2rem;
+      font-family: "Imperial Script", cursive;
+}
+
+body {
+    background-image: url('Rosado.jpg');
+
+}
+.titulo-secundario {
+    color: rgb(0, 0, 0);
+    text-decoration:solid;
+     font-family: "Imperial Script", cursive;
+}
+
+.Tarjeta-modelo {
+    font-family: "Imperial Script", cursive;
+    width: 50%;
+    height: 30%;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+p{
+    color: black;
+}

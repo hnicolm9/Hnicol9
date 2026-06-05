@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empledo</title>
+</head>
+<body>
+     <form action="">
+        <h2>Datos personales basicos</h2>
+
+        <!-- Titulos cajones -->
+        <label for="">Nombres</label>
+        <!-- Texto del cuadro -->
+        <input type="text" id="Nombre" name="nombre" placeholder="...">
+
+        <br><br>
+        <label for="">Apellidos</label>
+        <input type="text" id="Apellidos" name="Apellidos" placeholder="...">
+
+        <br><br>
+
+        <label for="CorreoPersonal">Correo Electronico: </label>
+        <input type="text" id="CorreoPersonal" name="email" placeholder="Correo@ejemplo.com" required>
+        <br><br>
+     </form>
+
+     <form action="">
+        <h2>Fecha de Disponibilidad</h2>
+         <label for="Disponibilidad"Fecha Disponibilidad:></label>
+        <input type="date" id="Disponibilidad" name="fecha_Dis">
+        <br><br>
+
+      <form action="">
+        
+        <h2>Nivel de estudios</h2>
+
+        <label for="estudios">Selecciona tu nivel de etudios</label>
+        <select name="estudios" id="estudios">
+        <option value="">---SELECCIONE UNA OPCIÓN---</option>
+        <option value="NV">preescolar</option>
+        <option value="NV">Primaria</option>
+        <option value="NV">Bachiller</option>
+        <option value="NV">Tecnico</option>
+        <option value="NV">Tecnologo</option>
+        <option value="NV">Universidad</option>
+        </select>
+        <br><br>
+      </form>
+    
+      <form>
+        <h2>Años de experiencia</h2>
+         <label for="Años">Años de experiencia: </label>
+        <input type="number" id="Años" name="Años" min="0" max="50">
+        <br><br>
+
+        <h2>Lenguajes de programación</h2>
+        <input type="checkbox" name="Lenguaje" required>
+        <label for="Lenguaje"> JAVA</label>
+        <input type="checkbox" name="Lenguaje" required>
+        <label for="Lenguaje"> PYTHON</label>
+         <input type="checkbox" name="Lenguaje" required>
+        <label for="Lenguaje"> HTML</label>
+        <br><br>
+
+        <h2>Carta de presentación</h2>
+         <label for="mensaje">Dejanos tu carta de presentación</label>
+        <br>
+        <textarea name="mensaje" id="mensaje" rows="4" cols="50" placeholder="Escribe aqui..."></textarea>
+        <br><br>
+        <button type="submint">Enviar formulario</button>
+        <button type="reset">Limpiar Formulario</button>
+    </form>
+
+    </body>
+</html>
